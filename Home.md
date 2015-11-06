@@ -1,7 +1,7 @@
 Welcome to the torontoopendataportal wiki!
 
-Link to subset of Toronto Open Data Portal metadata
-Includes:
+Link to subset of Toronto Open Data Portal metadata <br>
+Includes: <br>
 Name of data set <br>
 Data set owner <br>
 File format(s) <br>
